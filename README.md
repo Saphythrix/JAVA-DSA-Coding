@@ -438,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0523-continuous-subarray-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0973-k-closest-points-to-origin) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [3099-harshad-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/3099-harshad-number) |
 ## Geometry
 |  |
 | ------- |
