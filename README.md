@@ -433,6 +433,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0012-integer-to-roman) |
+| [0507-perfect-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0523-continuous-subarray-sum) |
 | [0973-k-closest-points-to-origin](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0973-k-closest-points-to-origin) |
