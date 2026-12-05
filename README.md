@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0130-surrounded-regions) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0200-number-of-islands](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0240-search-a-2d-matrix-ii) |
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0012-integer-to-roman) |
+| [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0523-continuous-subarray-sum) |
@@ -563,4 +565,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0056-merge-intervals) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
+## Number Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
