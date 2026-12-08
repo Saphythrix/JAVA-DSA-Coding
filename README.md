@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0130-surrounded-regions) |
+| [0136-single-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0200-number-of-islands](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
@@ -591,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0136-single-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0191-number-of-1-bits) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/2220-minimum-bit-flips-to-convert-number) |
 <!---LeetCode Topics End-->
