@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0189-rotate-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0215-kth-largest-element-in-an-array) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0061-rotate-list](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0061-rotate-list) |
 | [0088-merge-sorted-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0567-permutation-in-string) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -444,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0012-integer-to-roman) |
 | [0050-powx-n](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0050-powx-n) |
+| [0189-rotate-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0507-perfect-number) |
