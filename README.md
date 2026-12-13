@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0079-word-search) |
 | [0088-merge-sorted-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0127-word-ladder](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0127-word-ladder) |
+| [0128-longest-consecutive-sequence](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0347-top-k-frequent-elements) |
@@ -518,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0200-number-of-islands) |
 | [0695-max-area-of-island](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0695-max-area-of-island) |
