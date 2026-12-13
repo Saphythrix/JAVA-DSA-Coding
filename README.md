@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0169-majority-element](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0204-count-primes) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0127-word-ladder](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0127-word-ladder) |
+| [0169-majority-element](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0383-ransom-note) |
@@ -110,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0347-top-k-frequent-elements) |
@@ -196,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0240-search-a-2d-matrix-ii) |
@@ -236,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0387-first-unique-character-in-a-string) |
@@ -612,4 +617,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/2220-minimum-bit-flips-to-convert-number) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Saphythrix/JAVA-DSA-Coding/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
